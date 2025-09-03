@@ -1,0 +1,65 @@
+/* .contactmain {
+    background: linear-gradient(45deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("https://cdn.pixabay.com/photo/2016/11/02/22/53/background-1792968_960_720.jpg");
+} */
+
+.contact {
+    height: 650px;
+    width: 800px;
+    border: 2px solid black;
+    margin: auto;
+}
+
+.contactdata {
+    height: 150px;
+    background-color: cadetblue;
+    /* background: url("https://static.vecteezy.com/system/resources/previews/012/979/489/non_2x/abstact-red-line-banner-overlap-layers-on-black-background-with-free-space-for-your-design-modern-header-vector.jpg"); */
+}
+
+.box {
+    height: 500px;
+    width: 500px;
+    box-shadow: 0 0 10px black;
+    margin: -100px auto;
+    line-height: 50px;
+    padding: 20px;
+}
+
+.contacth1 {
+    text-align: center;
+    font-style: italic;
+    /* color: white; */
+}
+
+.contactpara {
+    text-align: center;
+    font-style: oblique;
+    /* color: white; */
+
+}
+
+.flex {
+    display: flex;
+    justify-content: space-around;
+    /* color: white; */
+}
+
+.contactbutton {
+    width: 100%;
+    /* color: white; */
+    padding: 5px;
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: blue;
+}
+
+.logos {
+    margin: auto;
+    width: 200px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+i {
+    color: blue;
+}
